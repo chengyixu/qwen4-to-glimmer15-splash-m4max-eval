@@ -1,0 +1,54 @@
+{
+  "draft": {
+    "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/glimmer15-meta-int4-dflash2/model.safetensors",
+    "bytes": 1750416504,
+    "sha256": "65247c973f2469b9766c89d3792a57f58977aef0231b0509dab86810ba5d962e"
+  },
+  "mmproj": {
+    "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/glimmer15-atomic-gguf/mmproj-Muse-Glimmer-1.5-30B-Uncensored-BF16.gguf",
+    "bytes": 3852786720,
+    "sha256": "96ae317bb6741636efe642451abe709c223b6d435977b0ba3134e0483ad2f057"
+  },
+  "targets": {
+    "q4_k_m": {
+      "file": "Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf",
+      "bytes": 16935316192,
+      "sha256": "8550cacbb313e343263de526873a3b2300da712b92e7600be4e3b1301c7381a3",
+      "assembly": "/Users/wilsonxu/Models/real-agent-lab/research/qwen4-to-glimmer15-20261226/splash-models-bench/.resolved/cadc4a2774bc28b5db8d6019dbcdba378f810490832cd01842263486321e8534",
+      "family": "Muse-Glimmer-1.5-30B",
+      "target_format": "gguf",
+      "vision_format": "gguf",
+      "quantizable_weights": false,
+      "reasoning": {
+        "default": "xhigh",
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "thinks": true
+      }
+    },
+    "iq4_xs": {
+      "file": "Muse-Glimmer-1.5-30B-Uncensored-IQ4_XS.gguf",
+      "bytes": 15218454464,
+      "sha256": "be1dfc821e7e89b16e372dff19dd22302385d3dde77ecf9c0e4290695734f9c7",
+      "assembly": "/Users/wilsonxu/Models/real-agent-lab/research/qwen4-to-glimmer15-20261226/splash-models-bench/.resolved/40efc6d917b28a02e0786eb6f00c583eca9c4660640826ea98ecb3393d31a715",
+      "family": "Muse-Glimmer-1.5-30B",
+      "target_format": "gguf",
+      "vision_format": "gguf",
+      "quantizable_weights": false,
+      "reasoning": {
+        "default": "xhigh",
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "thinks": true
+      }
+    }
+  }
+}

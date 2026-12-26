@@ -1,0 +1,141 @@
+{
+  "family": "Qwen4-35B-A3B",
+  "files": {
+    "config.json": {
+      "bytes": 304804,
+      "ctime_ns": 1796571705881910802,
+      "digest": "e6a1ce4a3c7cbe1aefd5797959f7f267d19ed911d12064e475c6324297583e78",
+      "mtime_ns": 1796571705876295932,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/config.json"
+    },
+    "draft/config.json": {
+      "bytes": 2072,
+      "ctime_ns": 1796571748645578785,
+      "digest": "62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f",
+      "mtime_ns": 1796571748609191585,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-radixark-dflash2/config.json"
+    },
+    "draft/model.safetensors": {
+      "bytes": 790326352,
+      "ctime_ns": 1796577062930394752,
+      "digest": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "mtime_ns": 1796577060912804652,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-radixark-dflash2/model.safetensors"
+    },
+    "target/model-00001-of-00007.safetensors": {
+      "bytes": 5318782415,
+      "ctime_ns": 1796597547810106073,
+      "digest": "aaea3bff1ab84a43ee699eab2e8d53bd4a65dcd617ba30f1878dc01934be4e5f",
+      "mtime_ns": 1796595705740658255,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/model-00001-of-00007.safetensors"
+    },
+    "target/model-00002-of-00007.safetensors": {
+      "bytes": 5310147035,
+      "ctime_ns": 1796576161794710072,
+      "digest": "c0fb222d06e1d78e7a714fc30c767a2d28b4592b4b1e7a711258145e42a57bfd",
+      "mtime_ns": 1796576141077780600,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/model-00002-of-00007.safetensors"
+    },
+    "target/model-00003-of-00007.safetensors": {
+      "bytes": 5306501708,
+      "ctime_ns": 1796600320218454223,
+      "digest": "e5805d20ec8101a2db282b621ca04b94732c7683fa6c8dbb6362f275263e831e",
+      "mtime_ns": 1796600317928537418,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/model-00003-of-00007.safetensors"
+    },
+    "target/model-00004-of-00007.safetensors": {
+      "bytes": 5336729895,
+      "ctime_ns": 1796600322494829219,
+      "digest": "672e7323e1a4374c8eb974f37b9fdcd1bfbfcf268b47dd478f8e444cd647d682",
+      "mtime_ns": 1796596949220058537,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/model-00004-of-00007.safetensors"
+    },
+    "target/model-00005-of-00007.safetensors": {
+      "bytes": 5293444943,
+      "ctime_ns": 1796600324788882431,
+      "digest": "ce45e96de328858322e3fc9e531bc288e7b08ec7d26887c26c4eb5515a21d4e7",
+      "mtime_ns": 1796596856908723700,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/model-00005-of-00007.safetensors"
+    },
+    "target/model-00006-of-00007.safetensors": {
+      "bytes": 5342226160,
+      "ctime_ns": 1796600327145482404,
+      "digest": "fd7a31a70228c7116b38979b774167b5357c275ecc3b82851de9f72c62d03f95",
+      "mtime_ns": 1796597545361274626,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/model-00006-of-00007.safetensors"
+    },
+    "target/model-00007-of-00007.safetensors": {
+      "bytes": 3642231962,
+      "ctime_ns": 1796600328735746876,
+      "digest": "6396cc6dcfec0824c62530889655baed21f724fd957b692f35083023437c4cdd",
+      "mtime_ns": 1796596158485909974,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/model-00007-of-00007.safetensors"
+    },
+    "tokenizer/chat_template.jinja": {
+      "bytes": 11670,
+      "ctime_ns": 1796571704549848534,
+      "digest": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+      "mtime_ns": 1796571704549162655,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/chat_template.jinja"
+    },
+    "tokenizer/config.json": {
+      "bytes": 304804,
+      "ctime_ns": 1796571705881910802,
+      "digest": "e6a1ce4a3c7cbe1aefd5797959f7f267d19ed911d12064e475c6324297583e78",
+      "mtime_ns": 1796571705876295932,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/config.json"
+    },
+    "tokenizer/tokenizer.json": {
+      "bytes": 13305274,
+      "ctime_ns": 1796576185966848194,
+      "digest": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+      "mtime_ns": 1796576184966863779,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/tokenizer.json"
+    },
+    "tokenizer/tokenizer_config.json": {
+      "bytes": 2228,
+      "ctime_ns": 1796571727935680008,
+      "digest": "7e75c09e3daca8d42554b9087103fa7c3ed7e53fb6a3377b66b1e737bab1d9d8",
+      "mtime_ns": 1796571727889313159,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/tokenizer_config.json"
+    },
+    "tokenizer/vocab.json": {
+      "bytes": 6970804,
+      "ctime_ns": 1796578199192828522,
+      "digest": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+      "mtime_ns": 1796578199190598672,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/vocab.json"
+    },
+    "vision/model-00001-of-00007.safetensors": {
+      "bytes": 5318782415,
+      "ctime_ns": 1796597547810106073,
+      "digest": "aaea3bff1ab84a43ee699eab2e8d53bd4a65dcd617ba30f1878dc01934be4e5f",
+      "mtime_ns": 1796595705740658255,
+      "path": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit/model-00001-of-00007.safetensors"
+    }
+  },
+  "model": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit",
+  "quantizable_weights": false,
+  "reasoning": {
+    "default": "high",
+    "efforts": [
+      "low",
+      "high",
+      "xhigh"
+    ],
+    "thinks": true
+  },
+  "sources": {
+    "draft": {
+      "repo": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-radixark-dflash2",
+      "revision": null
+    },
+    "target": {
+      "repo": "/Users/wilsonxu/Models/real-agent-lab/candidates/qwen4-atomic-mlx-ad-4bit",
+      "revision": null
+    }
+  },
+  "target_format": "mlx-affine",
+  "version": 1,
+  "vision_format": "safetensors"
+}
