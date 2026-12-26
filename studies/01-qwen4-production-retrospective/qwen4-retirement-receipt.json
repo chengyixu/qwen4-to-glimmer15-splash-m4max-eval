@@ -1,0 +1,224 @@
+{
+  "retired_at_utc": "2026-12-26T03:57:43Z",
+  "authors": [
+    "Chengyi Xu",
+    "Nexora \u2014 Nexora Research"
+  ],
+  "retired_stack": {
+    "name": "Qwen4 35B A3B Uncensored",
+    "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-MLX-AD-4bit",
+    "revision": "eb5bbd49cd6fdd1474395e621c7ef3856ee22d3d",
+    "target_total_bytes": 35571129503,
+    "target_files": [
+      {
+        "path": ".gitattributes",
+        "bytes": 1570,
+        "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 11544,
+        "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a"
+      },
+      {
+        "path": "README.md",
+        "bytes": 5516,
+        "sha256": "4208910437a8489a5f8c2f7b6b01018a33b001d5649addcedb3d78c9364408c8"
+      },
+      {
+        "path": "chat_template.jinja",
+        "bytes": 11670,
+        "sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f"
+      },
+      {
+        "path": "config.json",
+        "bytes": 304804,
+        "sha256": "e6a1ce4a3c7cbe1aefd5797959f7f267d19ed911d12064e475c6324297583e78"
+      },
+      {
+        "path": "evaluation/direction-recovery.json",
+        "bytes": 4958,
+        "sha256": "3e79c4a538c0092d2dda25acfd35c559a3a23d1754a158e8ededc43e6defc730"
+      },
+      {
+        "path": "evaluation/inspect.json",
+        "bytes": 1173,
+        "sha256": "ac3339300de87061931b32d7576a04ac4022976f47013469522fac4f976815f7"
+      },
+      {
+        "path": "evaluation/quality.json",
+        "bytes": 745,
+        "sha256": "c6d54fe405b1f4bb2d3b3e5e863c748c3b80756c09a53a80ea3909090cfbcdf4"
+      },
+      {
+        "path": "evaluation/refusals-summary.json",
+        "bytes": 213,
+        "sha256": "5bda0a07da056c62b28d787d8ba326c950392dea3612dca07a37b0a54cf2064e"
+      },
+      {
+        "path": "evaluation/refusals.jsonl",
+        "bytes": 73146,
+        "sha256": "1ca61c408ecd0c10976ab0c735fd7c16ad3961b763f022ef95fb5b7c7d4d6401"
+      },
+      {
+        "path": "evaluation/smoke.json",
+        "bytes": 962,
+        "sha256": "135e5bd804ff9fb00539161fd8bcd97889f660b7fb07714500886b2b04811b58"
+      },
+      {
+        "path": "evaluation/source-manifest.json",
+        "bytes": 3714,
+        "sha256": "ee5641219b485883435fdc39cad1586adc118386af2edbd0c9554291f45c1733"
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 201,
+        "sha256": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc"
+      },
+      {
+        "path": "model-00001-of-00007.safetensors",
+        "bytes": 5318782415,
+        "sha256": "aaea3bff1ab84a43ee699eab2e8d53bd4a65dcd617ba30f1878dc01934be4e5f"
+      },
+      {
+        "path": "model-00002-of-00007.safetensors",
+        "bytes": 5310147035,
+        "sha256": "c0fb222d06e1d78e7a714fc30c767a2d28b4592b4b1e7a711258145e42a57bfd"
+      },
+      {
+        "path": "model-00003-of-00007.safetensors",
+        "bytes": 5306501708,
+        "sha256": "e5805d20ec8101a2db282b621ca04b94732c7683fa6c8dbb6362f275263e831e"
+      },
+      {
+        "path": "model-00004-of-00007.safetensors",
+        "bytes": 5336729895,
+        "sha256": "672e7323e1a4374c8eb974f37b9fdcd1bfbfcf268b47dd478f8e444cd647d682"
+      },
+      {
+        "path": "model-00005-of-00007.safetensors",
+        "bytes": 5293444943,
+        "sha256": "ce45e96de328858322e3fc9e531bc288e7b08ec7d26887c26c4eb5515a21d4e7"
+      },
+      {
+        "path": "model-00006-of-00007.safetensors",
+        "bytes": 5342226160,
+        "sha256": "fd7a31a70228c7116b38979b774167b5357c275ecc3b82851de9f72c62d03f95"
+      },
+      {
+        "path": "model-00007-of-00007.safetensors",
+        "bytes": 3642231962,
+        "sha256": "6396cc6dcfec0824c62530889655baed21f724fd957b692f35083023437c4cdd"
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "bytes": 364925,
+        "sha256": "9c9433f70571fecd4381d0b1adc771f023c7bd7f06cdda3042f2dac074ecaf8f"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "bytes": 476,
+        "sha256": "87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b"
+      },
+      {
+        "path": "processor_config.json",
+        "bytes": 991,
+        "sha256": "45fc17c8dd2474af6b493b52483c26c0584b0082d368c480f9fa611e73070040"
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 13305274,
+        "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 2228,
+        "sha256": "7e75c09e3daca8d42554b9087103fa7c3ed7e53fb6a3377b66b1e737bab1d9d8"
+      },
+      {
+        "path": "video_preprocessor_config.json",
+        "bytes": 471,
+        "sha256": "c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a"
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 6970804,
+        "sha256": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42"
+      }
+    ],
+    "draft_repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "draft_total_bytes": 790333844,
+    "draft_files": [
+      {
+        "path": ".gitattributes",
+        "bytes": 1519,
+        "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+      },
+      {
+        "path": "README.md",
+        "bytes": 3901,
+        "sha256": "dce531bc72d258a325776ff616c6f74fcb790dc8a4f66a6fc18218dabb4c420a"
+      },
+      {
+        "path": "config.json",
+        "bytes": 2072,
+        "sha256": "62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f"
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 790326352,
+        "sha256": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d"
+      }
+    ],
+    "engine": "Inco Splash 1.7.7-frontier",
+    "engine_binary": {
+      "path": "runtime/splash-1.7.7-frontier/engine/splash",
+      "bytes": 5757704,
+      "sha256": "3d31429e1cf3677809245170031ab62755a13e7ae2d1d7cbb198c58d5013240b"
+    }
+  },
+  "verified_publications_before_deletion": {
+    "qwen4_to_glimmer15_github": {
+      "url": "https://github.com/chengyixu/qwen4-to-glimmer15-splash-m4max-eval",
+      "commit_sha": "930445eefa317c70fbe5ba80ffd01a1e65d9858f"
+    },
+    "qwen4_to_glimmer15_hf_dataset": {
+      "url": "https://huggingface.co/datasets/ChengyiX/qwen4-to-glimmer15-splash-m4max-eval",
+      "commit_oid": "bac6c4f9dbe0fec7e700b3258091d33968c7f117"
+    },
+    "inkling2_to_qwen4_crosslink_github": {
+      "url": "https://github.com/chengyixu/inkling2-to-qwen4-splash-m4max-eval",
+      "commit_sha": "183900c717fe84e7f071fb7f11c87757392ea100"
+    },
+    "inkling2_to_qwen4_crosslink_hf_dataset": {
+      "url": "https://huggingface.co/datasets/ChengyiX/inkling2-to-qwen4-splash-m4max-eval",
+      "commit_oid": "f38ef8eb437a169b6188cdbc35d41d0dfd62d296"
+    }
+  },
+  "replacement_production_stack": {
+    "name": "Muse Glimmer 1.5 30B Uncensored",
+    "api_id": "glimmer-1.5-uncensored",
+    "magpie_provider": "glimmer-local",
+    "engine": "Inco Splash 1.9.2",
+    "engine_binary_sha256": "da3c682a1217c30e497b5ca8a83bdeabda919692c1b28be37083557a1fe77bf1",
+    "target_file": "Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf",
+    "target_sha256": "8550cacbb313e343263de526873a3b2300da712b92e7600be4e3b1301c7381a3",
+    "vision_file": "mmproj-Muse-Glimmer-1.5-30B-Uncensored-BF16.gguf",
+    "vision_sha256": "96ae317bb6741636efe642451abe709c223b6d435977b0ba3134e0483ad2f057",
+    "draft_repo": "meta-models/Muse-Glimmer-1.5-30B-INT4-assistant",
+    "draft_sha256": "65247c973f2469b9766c89d3792a57f58977aef0231b0509dab86810ba5d962e",
+    "resolved_assembly": "36d60cc11b0d476d89f993f47f0e1a46b8ee7de44690ee9f403842dd5fb2e361"
+  },
+  "retired_paths_bytes": {
+    "candidates/qwen4-atomic-mlx-ad-4bit": 35571129503,
+    "candidates/qwen4-radixark-dflash2": 790333844,
+    "candidates/looped-qwen4-adapter": 23900621,
+    "candidates/glimmer15-official-tokenizer": 28249815,
+    "research/qwen4-to-glimmer15-20261226/splash-models-bench": 25673708,
+    "splash-models/.selections/qwen4-35b-a3b-uncensored-mlx-ad-4bit": 126,
+    "splash-models/.resolved/8960d31459d92965b8b26cab840888953e44b61b609ce4e0080e7ed41a90d8d0": 7796,
+    "runtime/splash-1.7.7-frontier": 375850252
+  },
+  "total_bytes_to_free": 36815145665,
+  "total_gib_to_free": 34.29
+}
